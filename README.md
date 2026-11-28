@@ -13,7 +13,7 @@ Também quero me aprofundar em backend e frontend, cybersecurity e dados, deixan
 ## Minha caixa de ferramentas
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,git,github" alt="Python, JavaScript, HTML, CSS, Git e GitHub" />
+  <img src="https://skillicons.dev/icons?i=python" alt="Python" />
 </p>
 
 ## Entre em contato

@@ -11,9 +11,9 @@ Meu objetivo é trabalhar com automação de processos, e por isso escolhi o Pyt
 Também quero me aprofundar em backend e frontend, cybersecurity e dados, deixando a porta aberta para seguir outros caminhos no futuro.
 
 
-## Linguagens e ferramentas
+## Tec. que estudo e uso
 
-<p> <img src="https://skillicons.dev/icons?i=python,github,vscode,linux&perline=9" alt="Python, GitHub, NumPy, VS Code e Linux" /> </p>
+<p> <img src="https://skillicons.dev/icons?i=python,github,selenium,vscode,linux&perline=9" alt="Python, GitHub, Selenium, VS Code e Linux" /> </p>
 
 ## LinkedIn
 

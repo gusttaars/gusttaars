@@ -2,9 +2,9 @@
 
 <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3ZDd5NWFxeTlibTVrZzM2bGhsZzN1M3hjbjdoZ2pqdW1wZnRobHBzZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/78XCFBGOlS6keY1Bil/giphy.gif" alt="GIF" width="500" />
 
-### Estudante de Engenharia de Software
+### Engineer Software
 
-Estudo Engenharia de Software no UniSenai PR e aproveito cada linha de código para aprender algo novo.
+Estudo Engenharia de Software no UniSenai PR.
 
 
 Meu objetivo é trabalhar com automação de processos, e por isso escolhi o Python como minha principal ferramenta de trabalho.

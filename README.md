@@ -2,8 +2,6 @@
 
 <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3ZDd5NWFxeTlibTVrZzM2bGhsZzN1M3hjbjdoZ2pqdW1wZnRobHBzZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/78XCFBGOlS6keY1Bil/giphy.gif" alt="GIF" width="500" />
 
-### Engineer Software
-
 Estudo Engenharia de Software no UniSenai PR.
 
 
@@ -15,9 +13,7 @@ Também quero me aprofundar em backend e frontend, cybersecurity e dados, deixan
 
 ## Minha caixa de ferramentas
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,git,github" alt="Python,Git e GitHub" />
-</p>
+<p> <img src="https://skillicons.dev/icons?i=python,js,html,css,git,github" alt="Python, JavaScript, HTML, CSS, Git e GitHub" /> </p>
 
 ## Entre em contato comigo
 

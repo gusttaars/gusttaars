@@ -1,75 +1,21 @@
-<div align="center">
+# Olá, Gustavo por aqui!
 
-<img src="assets/banner.svg" alt="gustavo, estudante apaixonado por tecnologia" width="720"/>
+https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3ZDd5NWFxeTlibTVrZzM2bGhsZzN1M3hjbjdoZ2pqdW1wZnRobHBzZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/78XCFBGOlS6keY1Bil/giphy.gif
+-->
+Sou estudante de Engenharia de Software no UniSenai PR.
 
-</div>
+Meu objetivo é trabalhar com automação de processos, por isso escolhi Python como principal ferramenta de trabalho.
 
-<br>
+Também quero estudar mais sobre backend e frontend, cybersecurity e dados. Podendo no futuro, seguir outros caminhos.
 
-> **Explore meu perfil como se fosse um repositório.** Clique nas pastas. 👇
+## Minha caixa de ferramentas
 
-<details>
-<summary>📁 <b>sobre/</b></summary>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,git,github" alt="Python, JavaScript, HTML, CSS, Git e GitHub" />
+</p>
 
-<br>
+## Vamos nos conectar
 
-```bash
-$ cat sobre.txt
-Estudante que gosta de tecnologia.
-Aprendendo, construindo e quebrando coisas até funcionarem.
-```
-
-</details>
-
-<details>
-<summary>📁 <b>stack/</b></summary>
-
-<br>
-
-```text
-# requirements.txt
-python          # a favorita 🐍
-javascript
-html
-css
-curiosidade>=1.0
-```
-
-</details>
-
-<details>
-<summary>📁 <b>historico/</b></summary>
-
-<br>
-
-```text
-$ git log --oneline --graph
-
-* a3f9c21 (HEAD -> main) feat: aprender um pouco mais todo dia
-* 7be41d0 fix: erro de sintaxe (era só um dois-pontos)
-* 2c8e5a7 feat: primeiro "Hello, World!"
-* 0000000 init: começou a curiosidade
-```
-
-</details>
-
-<details>
-<summary>📁 <b>contato/</b></summary>
-
-<br>
-
-```bash
-$ open https://github.com/gusttaars
-```
-
-[**github.com/gusttaars**](https://github.com/gusttaars)
-
-</details>
-
-<br>
-
-<div align="center">
-
-`exit code 0` · *sem bugs (por enquanto)* 😄
-
-</div>
+<a href="https://www.linkedin.com/in/SEU-USUARIO" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>

@@ -1,12 +1,14 @@
-# Olá, Gustavo por aqui!
+# Olá, mundo! Gustavo por aqui 👋
 
-https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3ZDd5NWFxeTlibTVrZzM2bGhsZzN1M3hjbjdoZ2pqdW1wZnRobHBzZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/78XCFBGOlS6keY1Bil/giphy.gif
--->
-Sou estudante de Engenharia de Software no UniSenai PR.
+<img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3ZDd5NWFxeTlibTVrZzM2bGhsZzN1M3hjbjdoZ2pqdW1wZnRobHBzZyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/78XCFBGOlS6keY1Bil/giphy.gif" alt="GIF" width="500" />
 
-Meu objetivo é trabalhar com automação de processos, por isso escolhi Python como principal ferramenta de trabalho.
+### Estudante de Engenharia de Software
 
-Também quero estudar mais sobre backend e frontend, cybersecurity e dados. Podendo no futuro, seguir outros caminhos.
+Estudo Engenharia de Software no UniSenai PR e aproveito cada linha de código para aprender algo novo.
+
+Meu objetivo é trabalhar com automação de processos, e por isso escolhi o Python como minha principal ferramenta de trabalho.
+
+Também quero me aprofundar em backend e frontend, cybersecurity e dados, deixando a porta aberta para seguir outros caminhos no futuro.
 
 ## Minha caixa de ferramentas
 

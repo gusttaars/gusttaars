@@ -11,12 +11,12 @@ Meu objetivo é trabalhar com automação de processos, e por isso escolhi o Pyt
 Também quero me aprofundar em backend e frontend, cybersecurity e dados, deixando a porta aberta para seguir outros caminhos no futuro.
 
 
-## Ferramentas
+## Principais ferramentas
 
 <p>
   <img src="https://skillicons.dev/icons?i=python" alt="Python" />
 </p>
 
-## Contato
+## 
 
 <a href="https://www.linkedin.com/in/gustavo-rodrigues-9121343b6/" target="_blank"> <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="48" /> </a>

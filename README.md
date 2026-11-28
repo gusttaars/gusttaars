@@ -13,9 +13,7 @@ Também quero me aprofundar em backend e frontend, cybersecurity e dados, deixan
 
 ## Minhas ferramentas
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python" alt="Python" />
-</p>
+<p> <img src="https://skillicons.dev/icons?i=python,github,docker,fastapi,flask,django,pandas,numpy,selenium,vscode,linux&perline=9" alt="Python, JavaScript, HTML, CSS, Git, GitHub, Docker, FastAPI, Flask, Django,pandas, NumPy, Selenium, VS Code e Linux" /> </p>
 
 ## LinkedIn
 

@@ -1,6 +1,6 @@
-<img src="banner.svg" alt="Gustavo Rodrigues - Software Engineering" width="100%" />
-
 # Olá, Gustavo por aqui!!!
+
+<img src="banner.svg" alt="Gustavo Rodrigues - Software Engineering" width="100%" />
 
 Estudo Engenharia de Software no UniSenai PR e aproveito cada linha de código para aprender algo novo.
 

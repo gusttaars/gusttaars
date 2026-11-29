@@ -8,7 +8,7 @@ Estudo Engenharia de Software no UniSenai PR e aproveito cada linha de código p
 Meu objetivo é trabalhar com automação de processos, e por isso escolhi o Python como minha principal ferramenta de trabalho.
 
 
-Também quero me aprofundar em backend e frontend, cibersegurança e dados, deixando a porta aberta para seguir outros caminhos no futuro.
+Também quero me aprofundar em backend e frontend, cybersecurity e dados, deixando a porta aberta para seguir outros caminhos no futuro.
 
 
 ## Tec.
